@@ -29,6 +29,7 @@ const STATIC_ROUTES: { path: string; priority: number }[] = [
   { path: "/gallery", priority: 0.6 },
   { path: "/team", priority: 0.6 },
   { path: "/career", priority: 0.6 },
+  { path: "/academic-partnerships", priority: 0.7 },
   { path: "/contact", priority: 0.7 },
 ];
 

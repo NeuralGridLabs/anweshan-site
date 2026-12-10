@@ -3,6 +3,7 @@ import type { NextConfig } from "next";
 import { OLD_REDIRECTS } from "./src/lib/old-redirects";
 
 const nextConfig: NextConfig = {
+  experimental: { agentUpgrade: "security" },
   turbopack: { root: import.meta.dirname },
   /* Two sources of redirects, in this order.
 

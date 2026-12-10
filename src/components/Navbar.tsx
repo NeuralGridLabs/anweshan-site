@@ -33,6 +33,7 @@ const mobileLinks: {
     children: [{ label: "Gallery", href: "/gallery" }],
   },
   { label: "Career", href: "/career" },
+  { label: "Academia", href: "/academic-partnerships" },
   { label: "Contact", href: "/contact" },
 ];
 
