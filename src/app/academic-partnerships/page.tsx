@@ -75,8 +75,8 @@ export default function AcademicPartnershipsPage() {
       <section id="students" className="scroll-mt-24 py-20 md:py-28">
         <div className="mx-auto max-w-[1400px] px-6">
           <Reveal><p className="eyebrow mb-5 text-primary-dark">Areas of engagement</p><h2 className="h2-section max-w-3xl text-forest">Find your place in the research process.</h2><p className="body-lg mt-5 max-w-3xl text-forest/70">Depending on academic interests, skills and ongoing assignments, students may contribute to different stages of research and public health practice.</p></Reveal>
-          <div className="mt-12 grid gap-px overflow-hidden rounded-3xl bg-forest/10 md:grid-cols-2 lg:grid-cols-3">
-            {engagementAreas.map((area, i) => <Reveal key={area.title} delay={i * 45} className="bg-ivory p-7 md:p-8"><span className="mb-7 block text-sm font-bold tabular-nums text-primary-dark">0{i + 1}</span><h3 className="h3-card text-forest">{area.title}</h3><p className="body mt-4 text-forest/70">{area.text}</p></Reveal>)}
+          <div className="mt-12 grid gap-0 md:grid-cols-2 lg:grid-cols-6">
+            {engagementAreas.map((area, i) => <Reveal key={area.title} delay={i * 45} className={`bg-ivory p-7 md:p-8 lg:col-span-2 ${i === 3 ? "lg:col-start-2" : i === 4 ? "lg:col-start-4" : ""}`}><span className="mb-7 block text-sm font-bold tabular-nums text-primary-dark">0{i + 1}</span><h3 className="h3-card text-forest">{area.title}</h3><p className="body mt-4 text-forest/70">{area.text}</p></Reveal>)}
           </div>
         </div>
       </section>
