@@ -173,6 +173,14 @@ export default async function CareerPage() {
       </section>
 
       {/* Applying */}
+      <section className="bg-ivory py-12">
+        <div className="mx-auto flex max-w-[1400px] flex-col gap-5 px-6 sm:flex-row sm:items-center sm:justify-between">
+          <p className="body-lg max-w-3xl text-forest">Looking for a research practicum or graduate placement?</p>
+          <Link href="/academic-partnerships" className="inline-flex w-fit items-center gap-2 rounded-full bg-forest px-6 py-3 font-semibold text-white transition-colors hover:bg-primary-dark">Explore academic opportunities <ArrowUpRight size={16} /></Link>
+        </div>
+      </section>
+
+      {/* Applying */}
       <section className="bg-mist py-20 md:py-28">
         <div className="max-w-[1400px] mx-auto px-6">
           {/* Single column: the image that sat beside this is removed, so the

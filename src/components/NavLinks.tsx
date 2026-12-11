@@ -39,6 +39,7 @@ const navLinks: NavItem[] = [
     ],
   },
   { label: "Career", href: "/career" },
+  { label: "Academia", href: "/academic-partnerships" },
   { label: "Contact", href: "/contact" },
 ];
 

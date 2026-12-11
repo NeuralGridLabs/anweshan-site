@@ -11,6 +11,7 @@ const siteLinks = [
   { label: "Clients", href: "/clients" },
   { label: "Team", href: "/team" },
   { label: "Career", href: "/career" },
+  { label: "Academic partnerships", href: "/academic-partnerships" },
 ];
 
 export default function Footer() {
